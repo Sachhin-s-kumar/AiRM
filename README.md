@@ -28,3 +28,4 @@ cargo test
 
 Project Goals
 Research in resource management, optimization and AI workloads; project will change with development of Rust language.
+WZCUB5
