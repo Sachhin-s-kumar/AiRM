@@ -1,0 +1,344 @@
+/* AiRM Minimal Dark Pastel Theme */
+
+window,
+.airm-window {
+    background-color: #171A20;
+    color: #ECE8E1;
+}
+
+.airm-headerbar {
+    background-color: #1B1F27;
+    color: #ECE8E1;
+    border-bottom: 1px solid rgba(236, 232, 225, 0.08);
+    box-shadow: none;
+    padding: 4px 10px;
+}
+
+.airm-sidebar {
+    background-color: #1C2028;
+    border-right: 1px solid rgba(236, 232, 225, 0.08);
+    padding: 16px 12px;
+}
+
+.airm-brand-title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    color: #ECE8E1;
+}
+
+.airm-brand-subtitle {
+    font-size: 11px;
+    color: #9A9EA8;
+}
+
+.airm-nav-button {
+    background-color: transparent;
+    color: #B8B4AC;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13.5px;
+    font-weight: 500;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.airm-nav-button:hover {
+    background-color: rgba(180, 167, 214, 0.09);
+    color: #ECE8E1;
+}
+
+.airm-nav-button.active {
+    background-color: rgba(180, 167, 214, 0.16);
+    border-color: rgba(180, 167, 214, 0.32);
+    color: #ECE8E1;
+    font-weight: 600;
+}
+
+.airm-content-scroll {
+    background-color: #171A20;
+}
+
+.airm-page-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ECE8E1;
+}
+
+.airm-page-subtitle {
+    font-size: 13px;
+    color: #9A9EA8;
+}
+
+.airm-card {
+    background-color: #232834;
+    border: 1px solid rgba(236, 232, 225, 0.08);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.20);
+    transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.airm-window.compact .airm-card {
+    padding: 12px 14px;
+    border-radius: 12px;
+}
+
+.airm-card-subtle {
+    background-color: #1E222C;
+    border: 1px solid rgba(236, 232, 225, 0.07);
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.airm-card-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #B4B0A8;
+    letter-spacing: 0.2px;
+}
+
+.airm-section-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ECE8E1;
+}
+
+.airm-metric-value {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ECE8E1;
+    font-feature-settings: "tnum";
+}
+
+.airm-metric-unit {
+    font-size: 13px;
+    font-weight: 500;
+    color: #9A9EA8;
+    font-feature-settings: "tnum";
+}
+
+.airm-caption {
+    font-size: 12px;
+    color: #9A9EA8;
+    font-feature-settings: "tnum";
+}
+
+.airm-tabular {
+    font-feature-settings: "tnum";
+}
+
+/* Status & Accent Pills */
+.airm-pill {
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    font-feature-settings: "tnum";
+}
+
+.airm-pill-lavender {
+    background-color: rgba(180, 167, 214, 0.16);
+    border-color: rgba(180, 167, 214, 0.34);
+    color: #D2C8EC;
+}
+
+.airm-pill-sage {
+    background-color: rgba(143, 185, 150, 0.16);
+    border-color: rgba(143, 185, 150, 0.34);
+    color: #B6DBBC;
+}
+
+.airm-pill-blue {
+    background-color: rgba(137, 180, 216, 0.16);
+    border-color: rgba(137, 180, 216, 0.34);
+    color: #B5D4EE;
+}
+
+.airm-pill-amber {
+    background-color: rgba(226, 180, 136, 0.16);
+    border-color: rgba(226, 180, 136, 0.34);
+    color: #EED0B2;
+}
+
+.airm-pill-rose {
+    background-color: rgba(217, 138, 138, 0.16);
+    border-color: rgba(217, 138, 138, 0.34);
+    color: #EEB6B6;
+}
+
+.airm-pill-muted {
+    background-color: rgba(236, 232, 225, 0.06);
+    border-color: rgba(236, 232, 225, 0.10);
+    color: #A4A8B3;
+}
+
+/* Progress bars */
+progressbar.airm-progress trough {
+    background-color: #181C24;
+    border-radius: 999px;
+    min-height: 7px;
+}
+
+progressbar.airm-progress progress {
+    border-radius: 999px;
+    min-height: 7px;
+}
+
+progressbar.airm-progress.lavender progress {
+    background-color: #B4A7D6;
+}
+
+progressbar.airm-progress.sage progress {
+    background-color: #8FB996;
+}
+
+progressbar.airm-progress.blue progress {
+    background-color: #89B4D8;
+}
+
+progressbar.airm-progress.amber progress {
+    background-color: #E2B488;
+}
+
+/* Status Banner */
+.airm-banner-healthy {
+    background-color: rgba(143, 185, 150, 0.10);
+    border: 1px solid rgba(143, 185, 150, 0.28);
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+
+.airm-banner-warning {
+    background-color: rgba(226, 180, 136, 0.11);
+    border: 1px solid rgba(226, 180, 136, 0.32);
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+
+.airm-banner-preview {
+    background-color: rgba(180, 167, 214, 0.10);
+    border: 1px solid rgba(180, 167, 214, 0.28);
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+
+/* Inputs, Filter Pills & Buttons */
+.airm-search {
+    background-color: #1B1F27;
+    color: #ECE8E1;
+    border: 1px solid rgba(236, 232, 225, 0.10);
+    border-radius: 10px;
+    padding: 4px 10px;
+    min-height: 36px;
+}
+
+.airm-search:focus-within {
+    border-color: rgba(180, 167, 214, 0.55);
+}
+
+.airm-button {
+    background-color: #2A303E;
+    color: #ECE8E1;
+    border: 1px solid rgba(236, 232, 225, 0.10);
+    border-radius: 9px;
+    padding: 6px 12px;
+    font-size: 12.5px;
+    font-weight: 500;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.airm-button:hover {
+    background-color: #32394A;
+    border-color: rgba(180, 167, 214, 0.30);
+}
+
+.airm-button.selected {
+    background-color: rgba(180, 167, 214, 0.20);
+    border-color: rgba(180, 167, 214, 0.45);
+    color: #ECE8E1;
+}
+
+.airm-button-sage.selected {
+    background-color: rgba(143, 185, 150, 0.20);
+    border-color: rgba(143, 185, 150, 0.45);
+    color: #ECE8E1;
+}
+
+/* Process ListView */
+.airm-table-header {
+    background-color: #1E222C;
+    border: 1px solid rgba(236, 232, 225, 0.08);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #9A9EA8;
+}
+
+listview.airm-process-list {
+    background-color: transparent;
+}
+
+listview.airm-process-list > row {
+    background-color: transparent;
+    padding: 2px 0;
+    border-radius: 10px;
+}
+
+listview.airm-process-list > row:hover {
+    background-color: transparent;
+}
+
+listview.airm-process-list > row:selected {
+    background-color: transparent;
+}
+
+.airm-proc-row {
+    background-color: #232834;
+    border: 1px solid rgba(236, 232, 225, 0.06);
+    border-radius: 10px;
+    padding: 10px 14px;
+    transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.airm-window.compact .airm-proc-row {
+    padding: 7px 12px;
+}
+
+.airm-proc-row:hover {
+    background-color: #282E3C;
+    border-color: rgba(236, 232, 225, 0.12);
+}
+
+.airm-proc-row.ai-workload {
+    background-color: rgba(180, 167, 214, 0.10);
+    border-color: rgba(180, 167, 214, 0.30);
+    border-left: 3px solid #B4A7D6;
+}
+
+.airm-proc-row.ai-workload:hover {
+    background-color: rgba(180, 167, 214, 0.15);
+}
+
+/* Chart surface */
+.airm-chart-box {
+    background-color: #1C2029;
+    border: 1px solid rgba(236, 232, 225, 0.06);
+    border-radius: 10px;
+    padding: 8px;
+}
+
+/* Dropdown & Switch subtle dark styling */
+dropdown.airm-dropdown > button {
+    background-color: #1D212A;
+    color: #ECE8E1;
+    border: 1px solid rgba(236, 232, 225, 0.12);
+    border-radius: 9px;
+    padding: 4px 10px;
+}
+
+switch.airm-switch:checked {
+    background-color: #8FB996;
+}

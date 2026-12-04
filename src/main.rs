@@ -2,8 +2,10 @@ use std::path::PathBuf;
 use std::time::{SystemTime, UNIX_EPOCH};
 
 mod gpu;
+mod monitor;
 mod scheduler;
 mod system;
+mod ui;
 mod utils;
 
 const APP_NAME: &str = "AiRM";
@@ -14,7 +16,16 @@ fn get_version() -> &'static str {
     APP_VERSION
 }
 
-fn main() {
+fn main() -> gtk4::glib::ExitCode {
+    if std::env::args().any(|arg| arg == "--cli") {
+        run_cli_monitor();
+        return gtk4::glib::ExitCode::SUCCESS;
+    }
+
+    ui::run()
+}
+
+fn run_cli_monitor() {
     println!("==================================");
     println!("       {} v{}", APP_NAME, get_version());
     println!("==================================");

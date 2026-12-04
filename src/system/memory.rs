@@ -1,6 +1,7 @@
 use sysinfo::System;
 
 // Stores the memory statistics collected from the system.
+#[derive(Debug, Clone)]
 pub struct MemoryStats {
     pub total: u64,
     pub used: u64,

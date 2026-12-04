@@ -3,7 +3,7 @@ use std::time::{SystemTime, UNIX_EPOCH};
 use sysinfo::System;
 
 /// Stores one observation of a running process.
-#[derive(Debug, Serialize)]
+#[derive(Debug, Clone, Serialize)]
 pub struct ProcessTelemetry {
     pub timestamp_unix_ms: u64,
     pub pid: u32,

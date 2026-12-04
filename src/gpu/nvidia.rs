@@ -1,6 +1,6 @@
 use std::process::Command;
 
-#[derive(Debug)]
+#[derive(Debug, Clone)]
 pub struct NvidiaInfo {
     pub utilization: u32,
     pub memory_used: u64,
